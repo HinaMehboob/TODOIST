@@ -1,0 +1,15 @@
+com\mycompany\todoapp\model\TaskPriority.class
+com\mycompany\todoapp\ui\DashboardFrame$1.class
+com\mycompany\todoapp\util\ColorPalette.class
+com\mycompany\todoapp\ui\DashboardFrame$ButtonRenderer.class
+com\mycompany\todoapp\ui\DashboardFrame.class
+com\mycompany\todoapp\MainApp.class
+com\mycompany\todoapp\ui\DashboardFrame$ButtonEditor.class
+com\mycompany\todoapp\ui\DashboardFrame$CustomRowRenderer.class
+com\mycompany\todoapp\ui\TaskTableModel.class
+com\mycompany\todoapp\service\TaskService.class
+com\mycompany\todoapp\ui\DashboardFrame$CustomHeaderRenderer.class
+com\mycompany\todoapp\ui\TaskDetailFrame.class
+com\mycompany\todoapp\ui\BaseFrame.class
+com\mycompany\todoapp\service\TaskInitializer.class
+com\mycompany\todoapp\model\Task.class
